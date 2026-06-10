@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="#0D1117">
+
+    <TextView
+        android:text="🛡️"
+        android:textSize="64sp"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:text="BrowserLock"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:text="Parental Browser Protection"
+        android:textSize="14sp"
+        android:textColor="#8B949E"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="32dp"/>
+
+    <TextView
+        android:id="@+id/statusText"
+        android:text="🔓 Status: UNLOCKED"
+        android:textSize="16sp"
+        android:textColor="#58A6FF"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:background="#161B22"
+        android:padding="12dp"/>
+
+    <EditText
+        android:id="@+id/pinInput"
+        android:hint="Enter parent PIN"
+        android:inputType="numberPassword"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#8B949E"
+        android:background="#21262D"
+        android:padding="14dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:gravity="center"
+        android:textSize="20sp"
+        android:letterSpacing="0.3"/>
+
+    <Button
+        android:id="@+id/lockBtn"
+        android:text="🔒  LOCK SETTINGS"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginBottom="8dp"
+        android:backgroundTint="#238636"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"/>
+
+    <Button
+        android:id="@+id/unlockBtn"
+        android:text="🔓  UNLOCK SETTINGS"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginBottom="8dp"
+        android:backgroundTint="#DA3633"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"/>
+
+    <Button
+        android:id="@+id/setupBtn"
+        android:text="⚙️  CHANGE PIN / SETTINGS"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginBottom="8dp"
+        android:backgroundTint="#30363D"
+        android:textColor="#FFFFFF"/>
+
+    <Button
+        android:id="@+id/adminBtn"
+        android:text="🔑  ACTIVATE DEVICE ADMIN"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:backgroundTint="#1F6FEB"
+        android:textColor="#FFFFFF"/>
+
+</LinearLayout>
